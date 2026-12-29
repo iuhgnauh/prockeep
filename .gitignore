@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+.metrics/size-baseline.local
+build/
+dist/
+AppIcon.iconset/
+AppIcon.icns

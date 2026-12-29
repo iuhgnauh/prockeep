@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tileGrad" x1="720" y1="140" x2="240" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F8FB"/>
+      <stop offset="100%" stop-color="#E9EEF5"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="512" y1="286" x2="512" y2="738" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3D4554"/>
+      <stop offset="55%" stop-color="#2B313D"/>
+      <stop offset="100%" stop-color="#1E232C"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="286" y1="324" x2="338" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="26" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="bladeShadow" x="-12%" y="-15%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- White Ceramic macOS Continuous Squircle Base -->
+  <path
+    d="M 512 100
+       C 742 100 818 100 871 153
+       C 924 206 924 282 924 512
+       C 924 742 924 818 871 871
+       C 818 924 742 924 512 924
+       C 282 924 206 924 153 871
+       C 100 818 100 742 100 512
+       C 100 282 100 206 153 153
+       C 206 100 282 100 512 100 Z"
+    fill="url(#tileGrad)"
+    stroke="#CBD5E1"
+    stroke-opacity="0.5"
+    stroke-width="2"
+    filter="url(#tileShadow)"
+  />
+
+  <!-- Stacked Process Blades -->
+  <g filter="url(#bladeShadow)">
+    <rect x="244" y="286" width="536" height="128" rx="38" fill="url(#bladeGrad)"/>
+    <rect x="244" y="448" width="536" height="128" rx="38" fill="url(#bladeGrad)"/>
+    <rect x="244" y="610" width="536" height="128" rx="38" fill="url(#bladeGrad)"/>
+  </g>
+
+  <!-- Active Service Indicators and Telemetry Bars -->
+  <circle cx="312" cy="350" r="26" fill="url(#emeraldGrad)"/>
+  <rect x="374" y="336" width="232" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="634" y="336" width="84" height="28" rx="14" fill="#64748B" fill-opacity="0.55"/>
+
+  <circle cx="312" cy="512" r="26" fill="url(#emeraldGrad)"/>
+  <rect x="374" y="498" width="286" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="688" y="498" width="30" height="28" rx="14" fill="#64748B" fill-opacity="0.55"/>
+
+  <circle cx="312" cy="674" r="26" fill="#64748B"/>
+  <rect x="374" y="660" width="188" height="28" rx="14" fill="#94A3B8" fill-opacity="0.55"/>
+</svg>
